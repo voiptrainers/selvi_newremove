@@ -1,0 +1,1 @@
+var e=`/assets/ferrous-Ca3acvIe.jpg`,t=`/assets/nonferrous-CCXW3uwJ.jpg`,n=`/assets/ewaste-BqfGr6AW.jpg`;export{t as n,e as r,n as t};
